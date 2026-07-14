@@ -1,0 +1,122 @@
+body {
+    margin: 0;
+    padding: 24px;
+    background: #8080a7;
+}
+
+.header {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.header h1 {
+    margin: 0 0 16px;
+    font-size: 28px;
+}
+
+.header-search {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+.search-column {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 260px;
+}
+
+.header-search button,
+.header-search input {
+    font-size: 16px;
+    padding: 12px 14px;
+}
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.grid-section {
+    width: fit-content;
+    max-width: 400px;
+    min-width: 260px;
+    padding: 16px;
+    background: white;
+    border-radius: 2px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+    overflow-wrap: anywhere;
+}
+
+#posterSection {
+    width: 400px;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#moviePoster {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+#titleSection {
+    font-size: 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+}
+
+#plotSection,
+#actorsSection {
+    font-size: 16px;
+    white-space: pre-wrap;
+}
+
+.hidden {
+    display: none;
+}
+
+#moviePoster {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+#titleSection {
+    font-size: 20px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+}
+
+#plotSection,
+#actorsSection {
+    font-size: 16px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+}
+
+.hidden {
+    display: none;
+}
+
+@media (max-width: 1140px) {
+    .header-search {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .grid-section {
+        width: 100%;
+        max-width: 100%;
+    }
+}

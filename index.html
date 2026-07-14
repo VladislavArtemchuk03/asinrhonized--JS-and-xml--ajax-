@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Сайт для фільму</title>
+</head>
+<body>
+    <section class="header">
+        <h1>Пошук</h1>
+        <form class="header-search" onsubmit="return false;">
+            <div class="search-column">
+                <button type="button" id="searchBtn">Пошук</button>
+                <input id="mainSearch" type="text" placeholder="Назва фільму">
+                <input id="seasonInput" type="number" min="1" max="100" placeholder="Сезон (1-100)">
+                <input id="episodeInput" type="number" min="1" max="100" placeholder="Серія (1-100)">
+            </div>
+            <div id="searchResult" class="movie-grid hidden">
+                <div class="grid-section" id="posterSection">
+                    <img id="moviePoster" alt="Постер фільму">
+                </div>
+                <div class="grid-section" id="titleSection"></div>
+                <div class="grid-section" id="plotSection"></div>
+                <div class="grid-section" id="actorsSection"></div>
+                <div class="grid-section" id="resultsSection"></div>
+            </div>
+        </form>
+    </section>
+    
+    
+</body>
+<script src="script.js"></script>
+</html>
